@@ -312,6 +312,7 @@ Consistent practice. Continuous improvement.
 | [0290-word-pattern](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0290-word-pattern/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0389-find-the-difference/) | Easy |
+| [0433-minimum-genetic-mutation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0567-permutation-in-string/) | Medium |
@@ -354,6 +355,7 @@ Consistent practice. Continuous improvement.
 | [0344-reverse-string](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0389-find-the-difference/) | Easy |
+| [0433-minimum-genetic-mutation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0556-next-greater-element-iii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0556-next-greater-element-iii/) | Medium |
 | [0567-permutation-in-string](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0567-permutation-in-string/) | Medium |
 | [0796-rotate-string](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0796-rotate-string/) | Easy |
@@ -531,6 +533,7 @@ Consistent practice. Continuous improvement.
 | [0199-binary-tree-right-side-view](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0207-course-schedule](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0210-course-schedule-ii/) | Medium |
+| [0433-minimum-genetic-mutation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0547-number-of-provinces](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0547-number-of-provinces/) | Medium |
 | [1306-jump-game-iii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1345-jump-game-iv/) | Hard |
@@ -826,4 +829,8 @@ Consistent practice. Continuous improvement.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0207-course-schedule/) | Medium |
+## Bidirectional Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0433-minimum-genetic-mutation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 <!---LeetCode Topics End-->
