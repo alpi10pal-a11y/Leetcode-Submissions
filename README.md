@@ -438,6 +438,7 @@ Consistent practice. Continuous improvement.
 | [0396-rotate-function](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0396-rotate-function/) | Medium |
 | [0556-next-greater-element-iii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0556-next-greater-element-iii/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [0788-rotated-digits](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0788-rotated-digits/) | Medium |
 | [0836-rectangle-overlap](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0836-rectangle-overlap/) | Easy |
@@ -529,6 +530,7 @@ Consistent practice. Continuous improvement.
 | [0207-course-schedule](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1306-jump-game-iii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1306-jump-game-iii/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
@@ -544,6 +546,7 @@ Consistent practice. Continuous improvement.
 | [0210-course-schedule-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0433-minimum-genetic-mutation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0547-number-of-provinces](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1306-jump-game-iii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1345-jump-game-iv/) | Hard |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
@@ -663,6 +666,7 @@ Consistent practice. Continuous improvement.
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0389-find-the-difference/) | Easy |
 | [0645-set-mismatch](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0645-set-mismatch/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
