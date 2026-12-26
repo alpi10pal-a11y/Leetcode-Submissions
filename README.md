@@ -187,6 +187,7 @@ Consistent practice. Continuous improvement.
 | [3742-maximum-path-score-in-a-grid](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -344,6 +345,7 @@ Consistent practice. Continuous improvement.
 | [3737-count-subarrays-with-majority-element-i](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -513,6 +515,7 @@ Consistent practice. Continuous improvement.
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -737,6 +740,7 @@ Consistent practice. Continuous improvement.
 | [3360-stone-removal-game](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3360-stone-removal-game/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
