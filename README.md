@@ -816,6 +816,7 @@ Consistent practice. Continuous improvement.
 | [0207-course-schedule](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/0547-number-of-provinces/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/alpi10pal-a11y/Leetcode-Submissions/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## Shortest Path
